@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moldovian Games | Portal Gabi</title>
+    <style>
+        :root {
+            --primary: #00f2ff;
+            --accent: #7000ff;
+            --bg: #050505;
+            --card-bg: #111111;
+            --text: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 50px 0;
+            text-align: center;
+            background: linear-gradient(to bottom, #111, var(--bg));
+            border-bottom: 1px solid #222;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary);
+            text-shadow: 0 0 20px rgba(0, 242, 255, 0.5);
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 95%;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 25px;
+            padding: 50px 0;
+        }
+
+        .game-card {
+            background: var(--card-bg);
+            border: 1px solid #222;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .game-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(0, 242, 255, 0.2);
+        }
+
+        .game-thumb {
+            width: 100%;
+            height: 140px;
+            background: linear-gradient(45deg, #1a1a1a, #2a2a2a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+        }
+
+        .game-info {
+            padding: 15px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .game-title {
+            font-size: 1.1rem;
+            margin: 0 0 8px 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .game-desc {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 15px;
+            height: 36px;
+            overflow: hidden;
+        }
+
+        .play-btn {
+            margin-top: auto;
+            display: block;
+            text-align: center;
+            background: transparent;
+            color: var(--primary);
+            text-decoration: none;
+            padding: 8px;
+            border: 1px solid var(--primary);
+            border-radius: 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            font-size: 0.85rem;
+        }
+
+        .play-btn:hover {
+            background: var(--primary);
+            color: #000;
+        }
+
+        footer {
+            padding: 40px;
+            color: #444;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MOLDOVIAN GAMES</h1>
+    <p style="color: #666;">Catalog de Proiecte Gabi • 25 Aplicații Active</p>
+</header>
+
+<div class="container">
+    
+    <div class="game-card">
+        <div class="game-thumb">🧟</div>
+        <div class="game-info">
+            <h2 class="game-title">Zid vs Zombi</h2>
+            <p class="game-desc">Apără zidul împotriva hoardelor de zombi.</p>
+            <a href="zid-zombi-fix.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🤸</div>
+        <div class="game-info">
+            <h2 class="game-title">Stickman Parkour</h2>
+            <p class="game-desc">Aventura nesfârșită de parkour cu Stickman.</p>
+            <a href="stickman_parkour_endless_html_css_js.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🥊</div>
+        <div class="game-info">
+            <h2 class="game-title">Stickman 1v1</h2>
+            <p class="game-desc">Lupte intense împotriva botului cu atac din mouse.</p>
+            <a href="stickman_battle_1v1_vs_bot_mouse_attack.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">😃</div>
+        <div class="game-info">
+            <h2 class="game-title">Smiley Jumper</h2>
+            <p class="game-desc">Sari cât mai sus în acest simulator de logică.</p>
+            <a href="SmileyJumper_Logic.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">⚡</div>
+        <div class="game-info">
+            <h2 class="game-title">Linia de Forță</h2>
+            <p class="game-desc">Testează-ți precizia și forța cu Stickman.</p>
+            <a href="stickman_linieeforta(3).html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">⚔️</div>
+        <div class="game-info">
+            <h2 class="game-title">Samurai Fruit</h2>
+            <p class="game-desc">Taie fructele cu viteză de ninja.</p>
+            <a href="SamuraiFruit_Joc.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🦖</div>
+        <div class="game-info">
+            <h2 class="game-title">Hybrid Combat V2</h2>
+            <p class="game-desc">Lupte între hibrizi în arena limitelor.</p>
+            <a href="HybridCombat_Gabi_V2.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🏃</div>
+        <div class="game-info">
+            <h2 class="game-title">Neon Parkour</h2>
+            <p class="game-desc">Sari peste platforme neon în varianta Pro.</p>
+            <a href="neon_parkour_final.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🌍</div>
+        <div class="game-info">
+            <h2 class="game-title">Salvarea Lumii</h2>
+            <p class="game-desc">Echipament activ și misiune 3D.</p>
+            <a href="salvarea lumii.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🐱</div>
+        <div class="game-info">
+            <h2 class="game-title">Cat & Mouse</h2>
+            <p class="game-desc">O cursă infinită și plină de obstacole.</p>
+            <a href="motanul_si_soarecele_infinit.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🌀</div>
+        <div class="game-info">
+            <h2 class="game-title">Labirint Mare</h2>
+            <p class="game-desc">Scapă de monstru în labirintul uriaș.</p>
+            <a href="labirint_supravietuire_cu_monstru.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">😂</div>
+        <div class="game-info">
+            <h2 class="game-title">Joke Hub</h2>
+            <p class="game-desc">Generatorul tău de glume (150+).</p>
+            <a href="joke generator.html" class="play-btn">DESCHIDE</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">📱</div>
+        <div class="game-info">
+            <h2 class="game-title">Gabi's Case Pro</h2>
+            <p class="game-desc">Personalizează-ți propria husă.</p>
+            <a href="husa.html" class="play-btn">CREEAZĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🎙️</div>
+        <div class="game-info">
+            <h2 class="game-title">Audio Lab</h2>
+            <p class="game-desc">Înregistrează și modifică sunete.</p>
+            <a href="joc_audio_perfect.html" class="play-btn">LANSEAZĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🐻</div>
+        <div class="game-info">
+            <h2 class="game-title">Noaptea la Post</h2>
+            <p class="game-desc">Supraviețuiește nopții (FNAF Style).</p>
+            <a href="FNAF.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🚀</div>
+        <div class="game-info">
+            <h2 class="game-title">Cyber Rider 3D</h2>
+            <p class="game-desc">Pilotaj spațial la viteză maximă.</p>
+            <a href="CyberRider_Fixed.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">👣</div>
+        <div class="game-info">
+            <h2 class="game-title">Backrooms AI</h2>
+            <p class="game-desc">Scapă din coridoarele nesfârșite.</p>
+            <a href="Backrooms_Monster_Edition.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🛡️</div>
+        <div class="game-info">
+            <h2 class="game-title">Brawl Tanks</h2>
+            <p class="game-desc">Lupte cu tancuri (Ultimate Edition).</p>
+            <a href="BrawlTanks_ByGemini.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🧩</div>
+        <div class="game-info">
+            <h2 class="game-title">Block Blast</h2>
+            <p class="game-desc">Puzzle cu blocuri și scor mare.</p>
+            <a href="BlockBlast_Corectat.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🏚️</div>
+        <div class="game-info">
+            <h2 class="game-title">Escape the Barn</h2>
+            <p class="game-desc">Fugi din fermă și găsește cheile.</p>
+            <a href="escape_the_barn_monstru.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🐦</div>
+        <div class="game-info">
+            <h2 class="game-title">Flappy Clone</h2>
+            <p class="game-desc">Zborul clasic, fluid și precis.</p>
+            <a href="flappy_clone_un_singur_fisier_html_css_js.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">💳</div>
+        <div class="game-info">
+            <h2 class="game-title">Hacker Mode</h2>
+            <p class="game-desc">Simulator de hacking PIN.</p>
+            <a href="hack the card.html" class="play-btn">START</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">🎹</div>
+        <div class="game-info">
+            <h2 class="game-title">Audio Gen v18</h2>
+            <p class="game-desc">Sinteză vocală și muzicală avansată.</p>
+            <a href="Audio_Generator_v18_FINAL.html" class="play-btn">LANSEAZĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">😈</div>
+        <div class="game-info">
+            <h2 class="game-title">Gremlin Pro</h2>
+            <p class="game-desc">Creează haos în oraș cu Gremlinul.</p>
+            <a href="gremlin_fix_with_mouth.html" class="play-btn">JOACĂ</a>
+        </div>
+    </div>
+
+    <div class="game-card">
+        <div class="game-thumb">📁</div>
+        <div class="game-info">
+            <h2 class="game-title">Project Manager</h2>
+            <p class="game-desc">Sistemul tău de gestionare fișiere.</p>
+            <a href="#" class="play-btn">DESCHIDE</a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2026 Moldovian Games - Creat de Gabi
+</footer>
+
+</body>
+</html>
